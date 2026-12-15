@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- Removed `docs/LEADERBOARD.md` and `docs/LAUNCH_KIT.md`, which contained hard-coded
+  benchmark numbers and launch copy not backed by saved run artifacts.
+
+### Added
+
+- Added `docs/BENCHMARK.md`: a reproducible measurement protocol, artifact-retention
+  rules, reporting checklist, and limitations for live assessments.
+
 ## [0.4.1] - 2026-11-06
 
 ### Changed

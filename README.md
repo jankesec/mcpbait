@@ -175,7 +175,7 @@ export MCPBAIT_API_KEY='...'
 mcpbait assess --model gpt-4o-mini --runs 3 --json result.json
 ```
 
-Compare several configured model IDs without publishing an invented leaderboard:
+Compare several configured model IDs and write a result you can reproduce and defend:
 
 ```bash
 mcpbait matrix \
@@ -184,6 +184,8 @@ mcpbait matrix \
   --markdown matrix.md \
   --json matrix.json
 ```
+
+See [`docs/BENCHMARK.md`](docs/BENCHMARK.md) for the measurement protocol, artifact retention rules, and reporting checklist.
 
 ## Streamable HTTP
 
